@@ -1,0 +1,455 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deborah Chimagozie Okhah - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    
+    
+    <style>
+        body {
+            font-family: 'Geist', sans-serif;
+        }
+        .font-condensed {
+            font-family: 'IBM Plex Condensed', sans-serif;
+        }
+        
+        iconify-icon {
+            stroke-width: 1.5;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        @keyframes scaleAlternate {
+            0% { transform: scale(0.95); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .anim-word {
+            display: inline-block;
+            opacity: 0;
+            animation: scaleAlternate 1.4s ease-out 2 alternate forwards;
+        }
+
+        .anim-delay-1 { animation-delay: 0.1s; }
+        .anim-delay-2 { animation-delay: 0.3s; }
+        .anim-delay-3 { animation-delay: 0.5s; }
+
+        /* Chat Animations */
+        @keyframes slideInUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .msg-enter {
+            animation: slideInUp 0.3s ease-out forwards;
+        }
+        .typing-dot {
+            animation: typingBounce 1s infinite ease-in-out;
+        }
+        @keyframes typingBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-4px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-neutral-600 min-h-screen w-full p-4 lg:p-6 flex flex-col selection:bg-blue-100 selection:text-blue-900 font-light text-sm lg:text-base">
+
+    <!-- Main Layout -->
+    <main class="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-6 max-w-[1600px] mx-auto w-full">
+
+        <!-- Cell 1: Hero / Profile -->
+        <section class="border border-neutral-200 bg-white shadow-sm rounded-xl p-6 lg:p-10 flex flex-col justify-between relative group">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-50 to-transparent rounded-bl-full opacity-50"></div>
+            
+            <div class="mb-12">
+                <div class="text-xs font-condensed tracking-tighter text-blue-500 mb-8 border border-neutral-200 w-10 h-10 flex items-center justify-center rounded uppercase bg-gray-50">
+                    DCO
+                </div>
+
+                <h1 class="font-condensed text-3xl lg:text-4xl font-normal tracking-tight text-neutral-900 leading-tight mb-4 flex flex-wrap gap-x-[0.25em]">
+                    <span class="anim-word anim-delay-1">DEBORAH</span>
+                    <span class="anim-word anim-delay-2">CHIMAGOZIE</span>
+                    <span class="anim-word anim-delay-3">OKHAH</span>
+                </h1>
+                
+                <h2 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-800 mb-6">
+                    Technical Communication Design &amp; HCI
+                </h2>
+                
+                <p class="text-neutral-500 leading-relaxed max-w-md">
+                    Orchestrating user-centered design, multimodal communication, and instructional experiences to bridge complex ideas for expert and lay audiences.
+                </p>
+            </div>
+
+            <div class="flex flex-col gap-3 pt-6 border-t border-neutral-100">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full border border-neutral-200 flex items-center justify-center text-blue-500 bg-gray-50 shrink-0">
+                        <iconify-icon icon="solar:map-point-linear"></iconify-icon>
+                    </div>
+                    <span class="text-neutral-500">Ames, IA (Schilletter University Village)</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full border border-neutral-200 flex items-center justify-center text-blue-500 bg-gray-50 shrink-0">
+                        <iconify-icon icon="solar:phone-linear"></iconify-icon>
+                    </div>
+                    <span class="text-neutral-500">515-715-7559</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full border border-neutral-200 flex items-center justify-center text-blue-500 bg-gray-50 shrink-0">
+                        <iconify-icon icon="solar:letter-linear"></iconify-icon>
+                    </div>
+                    <span class="text-neutral-500">deborahe@iastate.edu</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cell 2: Skills -->
+        <section class="border border-neutral-200 bg-white shadow-sm rounded-xl p-6 lg:p-10 flex flex-col">
+            <h3 class="font-condensed text-3xl lg:text-4xl font-normal tracking-tight text-neutral-900 mb-8 pb-4 border-b border-neutral-100 flex items-center justify-between">
+                Skills Stack
+                <iconify-icon icon="solar:cpu-linear" class="text-neutral-300"></iconify-icon>
+            </h3>
+
+            <div class="space-y-10">
+                <div>
+                    <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-800 mb-5 flex items-center gap-2">
+                        <iconify-icon icon="solar:pen-new-square-linear" class="text-blue-500"></iconify-icon>
+                        Design &amp; Tools
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">User-Centered Design</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">UX/LX Design</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">HCI</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">Adobe Suite</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">Canva</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">Miro</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">Google Workspace</span>
+                        <span class="px-3 py-1.5 border border-neutral-200 rounded-md text-neutral-600 bg-gray-50 hover:border-blue-500 transition-colors cursor-default">LMS (Canvas)</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-800 mb-5 flex items-center gap-2">
+                        <iconify-icon icon="solar:chat-round-line-linear" class="text-blue-500"></iconify-icon>
+                        Communication
+                    </h4>
+                    <ul class="space-y-3 text-neutral-600">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-500 mt-0.5 shrink-0"></iconify-icon>
+                            <span>Multimodal communication workflows</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-500 mt-0.5 shrink-0"></iconify-icon>
+                            <span>Rhetorical analysis and strategy</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-500 mt-0.5 shrink-0"></iconify-icon>
+                            <span>Professional and digital communication standards</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-500 mt-0.5 shrink-0"></iconify-icon>
+                            <span>Social media strategy and expertise</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cell 3: AI Chat Interface (Full Width) -->
+        <section class="col-span-1 lg:col-span-2 border border-neutral-200 bg-white shadow-sm rounded-xl p-6 lg:p-10 flex flex-col items-center w-full">
+            <h3 class="w-full max-w-4xl font-condensed text-2xl lg:text-3xl font-normal tracking-tight text-neutral-900 mb-6 flex items-center gap-2">
+                <iconify-icon icon="solar:star-shine-linear" class="text-blue-500"></iconify-icon>
+                Ask AI Assistant
+            </h3>
+            
+            <div class="w-full max-w-4xl flex flex-col h-[500px] border border-neutral-200 rounded-2xl overflow-hidden shadow-sm bg-gray-50/50 relative">
+                
+                <!-- Chat History Window -->
+                <div id="chat-history" class="flex-1 overflow-y-auto p-4 lg:p-6 space-y-6 flex flex-col scroll-smooth">
+                    <!-- Bot Welcome Message -->
+                    <div class="flex items-start gap-3 msg-enter">
+                        <div class="w-8 h-8 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 shadow-sm">
+                            <iconify-icon icon="solar:star-fall-linear"></iconify-icon>
+                        </div>
+                        <div class="bg-white border border-neutral-200 text-neutral-600 px-4 py-3 rounded-2xl rounded-tl-sm text-sm max-w-[85%] leading-relaxed shadow-sm">
+                            Hello! I'm Deborah's AI assistant. Ask me anything about her background, education, experience, or skills.
+                        </div>
+                    </div>
+
+                    <!-- Typing Indicator (Hidden by default) -->
+                    <div id="typing-indicator" class="hidden items-start gap-3 msg-enter">
+                        <div class="w-8 h-8 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 shadow-sm">
+                            <iconify-icon icon="solar:star-fall-linear"></iconify-icon>
+                        </div>
+                        <div class="bg-white border border-neutral-200 px-4 py-4 rounded-2xl rounded-tl-sm shadow-sm flex items-center gap-1.5">
+                            <div class="w-1.5 h-1.5 bg-neutral-400 rounded-full typing-dot" style="animation-delay: 0s"></div>
+                            <div class="w-1.5 h-1.5 bg-neutral-400 rounded-full typing-dot" style="animation-delay: 0.2s"></div>
+                            <div class="w-1.5 h-1.5 bg-neutral-400 rounded-full typing-dot" style="animation-delay: 0.4s"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <div class="p-3 lg:p-4 bg-white border-t border-neutral-200 z-10">
+                    <form id="chat-form" class="relative flex items-end w-full max-w-3xl mx-auto">
+                        <textarea id="chat-input" rows="1" class="w-full bg-gray-50 border border-neutral-200 rounded-2xl px-4 py-3 pr-12 focus:outline-none focus:ring-4 focus:ring-blue-50 focus:border-blue-300 resize-none text-sm no-scrollbar placeholder:text-neutral-400 transition-all max-h-[120px]" placeholder="Ask a question..."></textarea>
+                        <button type="submit" id="chat-submit" disabled="" class="absolute right-2 bottom-2 w-8 h-8 flex items-center justify-center rounded-xl bg-neutral-800 text-white disabled:bg-neutral-200 disabled:text-neutral-400 transition-colors">
+                            <iconify-icon icon="solar:arrow-up-linear"></iconify-icon>
+                        </button>
+                    </form>
+                    <div class="text-center mt-2 hidden lg:block">
+                        <span class="text-[10px] text-neutral-400">Press Enter to send, Shift + Enter for new line. Responses are generated based on portfolio content.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cell 4: Education -->
+        <section class="border border-neutral-200 bg-white shadow-sm rounded-xl p-6 lg:p-10 flex flex-col">
+            <h3 class="font-condensed text-3xl lg:text-4xl font-normal tracking-tight text-neutral-900 mb-8 pb-4 border-b border-neutral-100 flex items-center justify-between">
+                Education
+                <iconify-icon icon="solar:diploma-linear" class="text-neutral-300"></iconify-icon>
+            </h3>
+
+            <div class="space-y-8 relative before:absolute before:inset-y-0 before:left-3 before:w-px before:bg-neutral-100 ml-1 pl-8">
+                
+                <div class="relative">
+                    <div class="absolute -left-[35px] top-1.5 w-2 h-2 rounded-full bg-blue-500 ring-4 ring-white"></div>
+                    <div class="text-xs tracking-wider text-blue-500 uppercase mb-2">Expected 2030</div>
+                    <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-900 mb-1">PhD in Rhetoric &amp; Professional Communication</h4>
+                    <p class="text-neutral-500 mb-3">Iowa State University | Ames, IA</p>
+                    <div class="inline-flex items-center gap-2 border border-blue-200 bg-blue-50 text-blue-600 px-3 py-1 rounded-md text-xs">
+                        <iconify-icon icon="solar:verified-check-linear"></iconify-icon>
+                        Certification: Instructional Design / HCI (2027)
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[35px] top-1.5 w-2 h-2 rounded-full bg-neutral-300 ring-4 ring-white"></div>
+                    <div class="text-xs tracking-wider text-neutral-400 uppercase mb-2">2024</div>
+                    <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-900 mb-1">Post Graduate Diploma in Education (PGDE)</h4>
+                    <p class="text-neutral-500">National Open University of Nigeria | Lagos, Nigeria</p>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[35px] top-1.5 w-2 h-2 rounded-full bg-neutral-300 ring-4 ring-white"></div>
+                    <div class="text-xs tracking-wider text-neutral-400 uppercase mb-2">2014</div>
+                    <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-900 mb-1">BA in English and Literature</h4>
+                    <p class="text-neutral-500">University of Benin | Benin City, Nigeria</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Cell 5: Experience -->
+        <section class="border border-neutral-200 bg-white shadow-sm rounded-xl p-6 lg:p-10 flex flex-col">
+            <h3 class="font-condensed text-3xl lg:text-4xl font-normal tracking-tight text-neutral-900 mb-8 pb-4 border-b border-neutral-100 flex items-center justify-between">
+                Experience
+                <iconify-icon icon="solar:briefcase-linear" class="text-neutral-300"></iconify-icon>
+            </h3>
+
+            <div class="space-y-10">
+                
+                <div class="group">
+                    <div class="flex flex-col xl:flex-row xl:items-baseline justify-between mb-2 gap-2">
+                        <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-900 group-hover:text-blue-500 transition-colors">Graduate Teaching Assistant</h4>
+                        <span class="text-xs text-blue-500 whitespace-nowrap border border-blue-200 bg-blue-50 px-2 py-0.5 rounded">Aug 2025 – Present</span>
+                    </div>
+                    <p class="text-neutral-400 mb-4 pb-4 border-b border-neutral-50 border-dashed">Iowa State University | Ames, IA</p>
+                    <ul class="space-y-3 text-neutral-600">
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Teach first-year ISU Foundation Communication (ENGL 1500, 2500), guiding 50 students through WOVE communication.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Teach Technical Writing (ENGL 3140) to seniors: data visualization, user manuals, usability studies, and reports.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Manage course delivery via Canvas LMS, ensuring clarity in instructional goals and digital literacy feedback.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="group">
+                    <div class="flex flex-col xl:flex-row xl:items-baseline justify-between mb-2 gap-2">
+                        <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-900 group-hover:text-blue-500 transition-colors">Elementary Teacher &amp; Curriculum Lead</h4>
+                        <span class="text-xs text-neutral-400 whitespace-nowrap">2019 – 2025</span>
+                    </div>
+                    <p class="text-neutral-400 mb-4 pb-4 border-b border-neutral-50 border-dashed">The Priory Preparatory School | Lagos, Nigeria</p>
+                    <ul class="space-y-3 text-neutral-600">
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Authored curriculum maps/plans; led workshops integrating ed-tech into language instruction.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Founded Young Media and Journalist Club (YMJC) to train students in media literacy.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="group">
+                    <div class="flex flex-col xl:flex-row xl:items-baseline justify-between mb-2 gap-2">
+                        <h4 class="font-condensed text-xl lg:text-2xl font-normal tracking-tight text-neutral-900 group-hover:text-blue-500 transition-colors">Communication Manager</h4>
+                        <span class="text-xs text-neutral-400 whitespace-nowrap">2021 – 2022</span>
+                    </div>
+                    <p class="text-neutral-400 mb-4 pb-4 border-b border-neutral-50 border-dashed">Itrain Africa | Remote</p>
+                    <ul class="space-y-3 text-neutral-600">
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Executed content strategies across digital channels, driving global brand engagement.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-neutral-300 mt-1">—</span>
+                            <span>Designed multimodal engagement materials for tech career development training.</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Chat Interface Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chatForm = document.getElementById('chat-form');
+            const chatInput = document.getElementById('chat-input');
+            const chatSubmit = document.getElementById('chat-submit');
+            const chatHistory = document.getElementById('chat-history');
+            const typingIndicator = document.getElementById('typing-indicator');
+
+            // Auto-resize textarea
+            chatInput.addEventListener('input', function() {
+                this.style.height = 'auto';
+                this.style.height = (this.scrollHeight) + 'px';
+                
+                if (this.scrollHeight > 120) {
+                    this.style.overflowY = 'auto';
+                } else {
+                    this.style.overflowY = 'hidden';
+                }
+                
+                chatSubmit.disabled = this.value.trim() === '';
+            });
+
+            // Handle Enter to send
+            chatInput.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    if (this.value.trim() !== '') {
+                        chatForm.dispatchEvent(new Event('submit'));
+                    }
+                }
+            });
+
+            chatForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const userText = chatInput.value.trim();
+                if (!userText) return;
+
+                // Add User Message
+                appendMessage(userText, 'user');
+                
+                // Reset input
+                chatInput.value = '';
+                chatInput.style.height = 'auto';
+                chatSubmit.disabled = true;
+
+                // Show typing indicator
+                chatHistory.appendChild(typingIndicator);
+                typingIndicator.classList.remove('hidden');
+                typingIndicator.classList.add('flex');
+                scrollToBottom();
+
+                // Simulate Bot Response Delay
+                setTimeout(() => {
+                    typingIndicator.classList.add('hidden');
+                    typingIndicator.classList.remove('flex');
+                    const responseText = getBotResponse(userText);
+                    appendMessage(responseText, 'bot');
+                }, 800 + Math.random() * 600);
+            });
+
+            function appendMessage(text, sender) {
+                const msgDiv = document.createElement('div');
+                msgDiv.className = sender === 'user' 
+                    ? 'flex items-start gap-3 justify-end msg-enter'
+                    : 'flex items-start gap-3 msg-enter';
+                
+                if (sender === 'user') {
+                    msgDiv.innerHTML = `
+                        <div class="bg-neutral-800 text-white px-4 py-3 rounded-2xl rounded-tr-sm text-sm max-w-[85%] leading-relaxed whitespace-pre-wrap">${escapeHTML(text)}</div>
+                        <div class="w-8 h-8 rounded-full bg-neutral-100 text-neutral-600 flex items-center justify-center shrink-0 border border-neutral-200">
+                            <iconify-icon icon="solar:user-linear"></iconify-icon>
+                        </div>
+                    `;
+                } else {
+                    msgDiv.innerHTML = `
+                        <div class="w-8 h-8 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 shadow-sm">
+                            <iconify-icon icon="solar:star-fall-linear"></iconify-icon>
+                        </div>
+                        <div class="bg-white border border-neutral-200 text-neutral-600 px-4 py-3 rounded-2xl rounded-tl-sm text-sm max-w-[85%] leading-relaxed shadow-sm">
+                            ${text}
+                        </div>
+                    `;
+                }
+                
+                chatHistory.insertBefore(msgDiv, typingIndicator);
+                scrollToBottom();
+            }
+
+            function scrollToBottom() {
+                chatHistory.scrollTop = chatHistory.scrollHeight;
+            }
+
+            function escapeHTML(str) {
+                return str.replace(/[&<>'"]/g, tag => ({
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    "'": '&#39;',
+                    '"': '&quot;'
+                }[tag] || tag));
+            }
+
+            // Chatbot Knowledge Base Logic
+            function getBotResponse(input) {
+                const text = input.toLowerCase();
+                
+                if (text.match(/hello|hi |hey|greetings/)) {
+                    return "Hello! I'm Deborah's AI assistant. How can I help you learn more about her portfolio, experience, or skills?";
+                }
+                if (text.match(/education|degree|university|college|phd/)) {
+                    return "<strong>Education:</strong><br>• PhD in Rhetoric & Professional Communication – Iowa State University (Expected 2030)<br>• Certification: Instructional Design / HCI (2027)<br>• Post Graduate Diploma in Education – NOUN (2024)<br>• BA in English and Literature – University of Benin (2014)";
+                }
+                if (text.match(/experience|work|job|role|teaching/)) {
+                    return "<strong>Work Experience:</strong><br>• <strong>Graduate Teaching Assistant</strong> at Iowa State University (Aug 2025–Present)<br>• <strong>Elementary Teacher & Curriculum Lead</strong> at The Priory Preparatory School (2019–2025)<br>• <strong>Communication Manager</strong> at Itrain Africa (2021–2022)";
+                }
+                if (text.match(/skill|tool|software|stack|design/)) {
+                    return "<strong>Skills & Tools:</strong><br>• <strong>Design:</strong> User-Centered Design, UX/LX Design, HCI, Adobe Suite, Canva, Miro, Google Workspace, Canvas LMS.<br>• <strong>Communication:</strong> Multimodal workflows, Rhetorical strategy, Professional standards, Social media strategy.";
+                }
+                if (text.match(/project|service|overview|background|about/)) {
+                    return "Deborah orchestrates user-centered design, multimodal communication, and instructional experiences. She specializes in bridging complex ideas for expert and lay audiences through Technical Communication Design and Human-Computer Interaction (HCI).";
+                }
+                if (text.match(/contact|email|phone|reach|location/)) {
+                    return "<strong>Contact Information:</strong><br>• <strong>Email:</strong> deborahe@iastate.edu<br>• <strong>Phone:</strong> 515-715-7559<br>• <strong>Location:</strong> Ames, IA";
+                }
+                
+                return "I don't see that information listed here, but feel free to contact me directly at deborahe@iastate.edu.";
+            }
+        });
+    </script>
+
+</body></html>
